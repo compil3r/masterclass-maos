@@ -1,0 +1,33 @@
+# ============================================================================
+# DEPENDÊNCIAS DO PROJETO - RECONHECIMENTO DE GESTOS COM MÃO
+# ============================================================================
+
+# OpenCV: Biblioteca principal para processamento de imagens e vídeo
+# Usada para capturar frames da câmera, processar imagens e exibir resultados
+opencv-python==4.8.1.78
+
+# MediaPipe: Biblioteca do Google para detecção de poses, mãos, rosto
+# Usada especificamente para detectar e rastrear landmarks (pontos) das mãos
+mediapipe==0.10.8
+
+# NumPy: Biblioteca fundamental para computação numérica em Python
+# Usada internamente pelo OpenCV e MediaPipe para operações com arrays
+numpy==1.24.3
+
+# ============================================================================
+# INSTRUÇÕES DE INSTALAÇÃO
+# ============================================================================
+# 1. Crie um ambiente virtual (recomendado):
+#    python -m venv venv
+#
+# 2. Ative o ambiente virtual:
+#    - Windows (PowerShell): .\venv\Scripts\Activate.ps1
+#    - Windows (CMD): venv\Scripts\activate
+#    - Linux/Mac: source venv/bin/activate
+#
+# 3. Instale as dependências:
+#    pip install -r requirements.txt
+#
+# 4. Execute o programa:
+#    python main.py
+# ============================================================================
